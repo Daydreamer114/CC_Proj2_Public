@@ -1,0 +1,21 @@
+2026-05-11 10:43:58,238	INFO worker.py:2012 -- Started a local Ray instance.
+E:\mimilab2\.venv-ray\Lib\site-packages\ray\_private\worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+Ray mode: local
+Input: ray\input_cache\Comp3006J MiniProject 2 Dataset.from_s3.csv
+Chunk size: 5000
+Dispatched Ray tasks: 10
+Worker PID 102600 processed chunk 1: 5000 rows, 640 devices
+Worker PID 94324 processed chunk 2: 5000 rows, 647 devices
+Worker PID 99236 processed chunk 3: 5000 rows, 645 devices
+Worker PID 73812 processed chunk 4: 5000 rows, 644 devices
+Worker PID 94324 processed chunk 5: 5000 rows, 646 devices
+Worker PID 102600 processed chunk 6: 5000 rows, 645 devices
+Worker PID 99236 processed chunk 7: 5000 rows, 639 devices
+Worker PID 73812 processed chunk 8: 5000 rows, 645 devices
+Worker PID 102600 processed chunk 9: 5000 rows, 647 devices
+Worker PID 94324 processed chunk 10: 5000 rows, 647 devices
+Total devices scanned: 648
+Abnormal devices found: 226
+Output: ray\output\anomaly_devices_s3.txt
+Elapsed seconds: 6.600

@@ -1,0 +1,6 @@
+engine,job,runs,mean_seconds,min_seconds,max_seconds,parallelism,notes
+"MapReduce (local pipe, Python 3.13)",Job1_sensor_count,3,0.214,0.211,0.219,1 mapper proc + sort + 1 reducer proc,stdout matches A's reference output exactly
+"MapReduce (local pipe, Python 3.13)",Job2_building_alert,3,0.173,0.164,0.181,1 mapper proc + sort + 1 reducer proc,stdout matches A's reference output exactly
+"MapReduce (local pipe, Python 3.13)",Job3_top_devices,3,0.219,0.215,0.223,1 mapper proc + sort + 1 reducer proc,stdout matches A's reference output exactly
+"MapReduce (local pipe, sum of 3 jobs)",ALL_THREE_JOBS,3,0.606,,,"sequential, 3 separate pipelines",sum of mean times of Job1 + Job2 + Job3
+"Ray local mode (Python 3.12, Ray 2.55.1)",anomaly_detection,1 (B's verified S3 run),6.600,,,10 dispatched @ray.remote tasks on 4 worker PIDs,detected 226 abnormal devices

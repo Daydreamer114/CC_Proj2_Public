@@ -1,0 +1,13 @@
+building,status,count
+Arts,ERROR,185
+Arts,WARNING,472
+Business,ERROR,194
+Business,WARNING,513
+Engineering,ERROR,394
+Engineering,WARNING,485
+Library,ERROR,948
+Library,WARNING,674
+Science,ERROR,534
+Science,WARNING,2254
+SportsCentre,ERROR,167
+SportsCentre,WARNING,499
